@@ -2,12 +2,7 @@
 
 Proyek latihan praktikum Git.
 
-cat > README.md <<'EOF'
-# Proyek Kalkulator
+## Cara Menjalankan
 
-Ini adalah proyek praktikum 1 Git.
-Proyek ini dibuat untuk mempelajari dasar Git dan Version Control.
-
-Dibuat oleh: Nur Anisyah
-Program Studi: Informatika
-EOF
+```bash
+python3 kalkulator.py
