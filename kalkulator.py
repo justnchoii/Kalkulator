@@ -8,9 +8,13 @@ def tambah(a, b):
 def kurang(a, b):
     return a - b
 
+# Fungsi untuk melakukan pembagian
+def bagi(a, b):
+    return a / b
 
 # Menjalankan program kalkulator
 if __name__ == "__main__":
     print("Kalkulator Sederhana")
     print("2 + 3 =", tambah(2, 3))
     print("5 - 2 =", kurang(5, 2))
+    print("6 / 2 =", bagi(6, 2))
