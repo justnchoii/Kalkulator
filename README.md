@@ -1,3 +1,4 @@
+
 # Kalkulator Sederhana
 
 Proyek latihan praktikum Git.
@@ -6,3 +7,12 @@ Proyek latihan praktikum Git.
 
 ```bash
 python3 kalkulator.py
+```
+
+## Penulis
+
+Nama: Nur Anisyah
+
+Program Studi: Informatika
+
+Universitas Muhammadiyah Makassar
