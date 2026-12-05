@@ -17,6 +17,11 @@ def kali(a, b):
     return a * b
 
 
+# Fungsi untuk mencari nilai maksimum
+def maksimum(a, b):
+    return max(a, b)
+
+
 # Menjalankan program kalkulator
 if __name__ == "__main__":
     print("Kalkulator Versi A")
@@ -24,3 +29,4 @@ if __name__ == "__main__":
     print("5 - 2 =", kurang(5, 2))
     print("6 / 2 =", bagi(6, 2))
     print("4 * 3 =", kali(4, 3))
+    print("Maksimum dari 8 dan 5 =", maksimum(8, 5))
