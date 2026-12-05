@@ -12,4 +12,7 @@ __pycache__/
 venv/
 
 # File sementara
-*.tmpdesktop.ini
+*.tmp
+
+# File Windows
+desktop.ini
