@@ -7,3 +7,9 @@ __pycache__/
 
 # File rahasia
 *.env
+
+# Folder virtual environment
+venv/
+
+# File sementara
+*.tmp
