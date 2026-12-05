@@ -1,9 +1,16 @@
+
 # Fungsi untuk melakukan penjumlahan
 def tambah(a, b):
     return a + b
+
+
+# Fungsi untuk melakukan pengurangan
+def kurang(a, b):
+    return a - b
 
 
 # Menjalankan program kalkulator
 if __name__ == "__main__":
     print("Kalkulator Sederhana")
     print("2 + 3 =", tambah(2, 3))
+    print("5 - 2 =", kurang(5, 2))
