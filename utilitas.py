@@ -4,3 +4,4 @@ def format_hasil(operasi, a, b, hasil):
 #Fungsi untuk menghitung pangkat
 def pangkat(a, b):
     return a ** b
+# Penulis: Choii
