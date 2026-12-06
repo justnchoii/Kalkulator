@@ -20,3 +20,4 @@ Nama: Nur Anisyah
 Program Studi: Informatika
 
 Universitas Muhammadiyah Makassar
+- Perpangkatan
