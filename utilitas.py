@@ -13,7 +13,7 @@ def pangkat(a, b):
 # Fungsi untuk menghitung modulus
 def modulus(a, b):
  if b == 0:
-	return "Error: modulus dengan nol" 
+    return "Error: modulus dengan nol" 
  return a % b
 
 
