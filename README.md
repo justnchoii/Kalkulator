@@ -1,7 +1,7 @@
 
 # Kalkulator Sederhana
 
-Proyek latihan praktikum Git (kelompok Informatika).
+Proyek latihan Git dan GitHub oleh Choii
 
 ## Fitur
 
