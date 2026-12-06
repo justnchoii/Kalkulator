@@ -1,7 +1,8 @@
 
 # Kalkulator Sederhana
 
-Proyek praktikum Git dan GitHub oleh Budi
+Proyek latihan Git dan GitHub oleh Choii dan Budi
+
 ## Fitur
 
 - Penjumlahan, pengurangan, perkalian, dan pembagian
