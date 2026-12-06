@@ -1,4 +1,5 @@
-from utilitas import format_hasil, pangkat
+
+from utilitas import format_hasil, pangkat, modulus
 
 # Fungsi untuk melakukan penjumlahan
 def tambah(a, b):
@@ -9,15 +10,18 @@ def tambah(a, b):
 def kurang(a, b):
     return a - b
 
+
 # Fungsi untuk melakukan pembagian
 def bagi(a, b):
     return round(a / b, 2)
+
 
 # Fungsi untuk menghitung akar
 def akar(a):
     if a < 0:
         return "Error: akar bilangan negatif"
     return round(a ** 0.5, 2)
+
 
 # Fungsi untuk melakukan perkalian
 def kali(a, b):
@@ -38,4 +42,5 @@ if __name__ == "__main__":
     print("4 * 3 =", kali(4, 3))
     print("Maksimum dari 8 dan 5 =", maksimum(8, 5))
     print(format_hasil("^", 2, 10, pangkat(2, 10)))
+    print(format_hasil("%", 17, 5, modulus(17, 5)))
     print("akar 16 =", akar(16))

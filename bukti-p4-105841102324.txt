@@ -1,0 +1,39 @@
+* fca7e8f Tambah fungsi maksimum
+*   06e5f93 Selesaikan konflik perubahan judul
+|\  
+| * a2e464b Ubah judul menjadi versi B
+* | 75f2274 Ubah judul menjadi versi A
+|/  
+* ff3e5bc Tambah bagian penulis di README
+*   6355027 Selesaikan merge fitur perkalian
+|\  
+| * ad32cae Tambah fungsi perkalian
+* | d2eae80 Tambah fungsi pembagian
+|/  
+* 509e7c1 Tambah fungsi pengurangan
+* ce285b1 Perbaiki aturan gitignore
+* 77461ef Abaikan file desktop.ini
+* edb8e26 Tambah CHANGELOG praktikum 2
+* a169243 Perbarui aturan gitignore
+* c7c17bf Tambah komentar pada kalkulator
+* 5893092 Perbaiki file utilitas
+* ab3e13c Berhenti melacak debug.log
+* 7717dd5 Tidak sengaja commit debug.log
+* 928974d Tambah .gitignore
+* 0ab99d2 Hapus catatan sementara
+* 974a722 Tambah catatan sementara
+* d63471e Ganti nama bantuan.py menjadi utilitas.py
+* d3251ad Pisahkan format hasil ke bantuan.py
+* b3af753 Tambah cara menjalankan di README
+* 50850ed Tambah cara menjalankan di README
+* bb66522 Menambahkan bukti praktikum 1
+* 5de46e0 Tambah catatan kedua
+* 576a8fb Tambah catatan pertama
+* 8be4e37 Tambah fungsi tambah
+* 8fa71a5 Tambah README proyek
+Kalkulator Versi A
+2 + 3 = 5
+5 - 2 = 3
+6 / 2 = 3.0
+4 * 3 = 12
+Maksimum dari 8 dan 5 = 8
