@@ -6,6 +6,8 @@ Proyek latihan Git dan GitHub oleh Choii dan Budi
 ## Fitur
 
 - Penjumlahan, pengurangan, perkalian, dan pembagian
+- Perpangkatan
+- Sinkronisasi dari clone Choii
 
 ## Cara Menjalankan
 
@@ -20,5 +22,5 @@ Nama: Nur Anisyah
 Program Studi: Informatika
 
 Universitas Muhammadiyah Makassar
-- Perpangkatan
-- Sinkronisasi dari clone Choii
+
+Latihan Git Pull Rebase oleh Choii
