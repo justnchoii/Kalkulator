@@ -21,3 +21,4 @@ Program Studi: Informatika
 
 Universitas Muhammadiyah Makassar
 - Perpangkatan
+- Sinkronisasi dari clone Choii
