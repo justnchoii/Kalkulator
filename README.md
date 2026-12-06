@@ -3,6 +3,10 @@
 
 Proyek latihan praktikum Git.
 
+## Fitur
+
+- Penjumlahan, pengurangan, perkalian, dan pembagian
+
 ## Cara Menjalankan
 
 ```bash
