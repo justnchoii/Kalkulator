@@ -11,7 +11,7 @@ def kurang(a, b):
 
 # Fungsi untuk melakukan pembagian
 def bagi(a, b):
-    return a / b
+    return round(a / b, 2)
 
 # Fungsi untuk melakukan perkalian
 def kali(a, b):
