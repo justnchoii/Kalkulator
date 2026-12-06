@@ -1,3 +1,4 @@
+from utilitas import format_hasil, pangkat
 
 # Fungsi untuk melakukan penjumlahan
 def tambah(a, b):
@@ -30,3 +31,4 @@ if __name__ == "__main__":
     print("6 / 2 =", bagi(6, 2))
     print("4 * 3 =", kali(4, 3))
     print("Maksimum dari 8 dan 5 =", maksimum(8, 5))
+    print(format_hasil("^", 2, 10, pangkat(2, 10)))
