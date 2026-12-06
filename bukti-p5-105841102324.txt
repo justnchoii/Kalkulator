@@ -1,0 +1,40 @@
+* 0f2a1fd (HEAD -> main) Tambah dokumentasi pengguna
+* 0d75430 Bulatkan hasil bagi 2 desimal
+* 8dfab4d (tag: v1.1.0) Tambah fungsi pangkat
+* e908bfe (tag: v1.0.1) Perbaiki daftar fitur di README
+* fca7e8f (tag: v1.0.0, feature/maksimum) Tambah fungsi maksimum
+*   06e5f93 Selesaikan konflik perubahan judul
+|\  
+| * a2e464b (feature/judul-b) Ubah judul menjadi versi B
+* | 75f2274 (feature/judul-a) Ubah judul menjadi versi A
+|/  
+* ff3e5bc (docs/readme) Tambah bagian penulis di README
+*   6355027 Selesaikan merge fitur perkalian
+|\  
+| * ad32cae Tambah fungsi perkalian
+* | d2eae80 Tambah fungsi pembagian
+|/  
+* 509e7c1 Tambah fungsi pengurangan
+* ce285b1 Perbaiki aturan gitignore
+* 77461ef Abaikan file desktop.ini
+* edb8e26 Tambah CHANGELOG praktikum 2
+* a169243 Perbarui aturan gitignore
+* c7c17bf Tambah komentar pada kalkulator
+* 5893092 Perbaiki file utilitas
+* ab3e13c Berhenti melacak debug.log
+* 7717dd5 Tidak sengaja commit debug.log
+* 928974d Tambah .gitignore
+* 0ab99d2 Hapus catatan sementara
+* 974a722 Tambah catatan sementara
+* d63471e Ganti nama bantuan.py menjadi utilitas.py
+* d3251ad Pisahkan format hasil ke bantuan.py
+* b3af753 Tambah cara menjalankan di README
+* 50850ed Tambah cara menjalankan di README
+* bb66522 Menambahkan bukti praktikum 1
+* 5de46e0 Tambah catatan kedua
+* 576a8fb Tambah catatan pertama
+* 8be4e37 Tambah fungsi tambah
+* 8fa71a5 Tambah README proyek
+v1.0.0          Rilis pertama: tambah, kurang, kali, bagi
+v1.0.1          Perbaikan dokumentasi
+v1.1.0          Rilis fitur pangkat

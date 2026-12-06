@@ -13,6 +13,10 @@ def kurang(a, b):
 def bagi(a, b):
     return round(a / b, 2)
 
+# Fungsi untuk menghitung akar
+def akar(a):
+    return a ** 0.5
+
 # Fungsi untuk melakukan perkalian
 def kali(a, b):
     return a * b
@@ -33,3 +37,4 @@ if __name__ == "__main__":
     print("Maksimum dari 8 dan 5 =", maksimum(8, 5))
     print(format_hasil("^", 2, 10, pangkat(2, 10)))
     print(format_hasil("%", 17, 5, modulus(17, 5)))
+    print("akar 16 =", akar(16))

@@ -1,0 +1,15 @@
+402157f HEAD@{0}: reset: moving to 402157f
+a6e7b24 HEAD@{1}: reset: moving to HEAD~3
+402157f HEAD@{2}: commit: Hapus config.txt
+1163e06 HEAD@{3}: reset: moving to HEAD~1
+079b8b9 HEAD@{4}: reset: moving to HEAD~1
+da6058a HEAD@{5}: reset: moving to HEAD~1
+48c3187 HEAD@{6}: reset: moving to HEAD~1
+62737c3 HEAD@{7}: commit: Tambah config.txt
+48c3187 HEAD@{8}: revert: Revert "Tambah config.txt"
+da6058a HEAD@{9}: commit: Tambah config.txt
+079b8b9 HEAD@{10}: commit (amend): Tambah baris ke-6
+dce613e HEAD@{11}: commit (amend): Tambah baris ke-6
+72d0e93 HEAD@{12}: commit: Tambah bris ke-6
+1163e06 HEAD@{13}: checkout: moving from e30a9a6fcee7beb8a0eaf346cc59bef07ec25ae3 to main
+e30a9a6 HEAD@{14}: checkout: moving from main to HEAD~3
