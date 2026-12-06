@@ -1,3 +1,4 @@
+
 from utilitas import format_hasil, pangkat, modulus
 
 # Fungsi untuk melakukan penjumlahan
@@ -9,13 +10,18 @@ def tambah(a, b):
 def kurang(a, b):
     return a - b
 
+
 # Fungsi untuk melakukan pembagian
 def bagi(a, b):
     return round(a / b, 2)
 
+
 # Fungsi untuk menghitung akar
 def akar(a):
-    return a ** 0.5
+    if a < 0:
+        return "Error: akar bilangan negatif"
+    return round(a ** 0.5, 2)
+
 
 # Fungsi untuk melakukan perkalian
 def kali(a, b):
