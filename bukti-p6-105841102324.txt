@@ -1,0 +1,27 @@
+origin	git@github.com:justnchoii/Kalkulator.git (fetch)
+origin	git@github.com:justnchoii/Kalkulator.git (push)
+  docs/readme      ff3e5bc Tambah bagian penulis di README
+  feature/akar     f6171ce [origin/feature/akar: gone] Tambah fungsi akar
+  feature/judul-a  75f2274 Ubah judul menjadi versi A
+  feature/judul-b  a2e464b Ubah judul menjadi versi B
+  feature/maksimum fca7e8f Tambah fungsi maksimum
+* main             584b7a3 [origin/main] Tambah catatan latihan rebase Budi
+* 584b7a3 Tambah catatan latihan rebase Budi
+* ce47188 Tambah catatan latihan rebase
+*   ce13a52 Selesaikan konflik README
+|\  
+| * b8ac4b9 Ubah deskripsi README oleh Choii
+* | 4770b69 Ubah deskripsi README oleh Budi
+|/  
+*   d4d025a Merge branch 'main' of github.com:justnchoii/Kalkulator
+|\  
+| * 59b00f2 Tambah informasi penulis Budi
+| * 9e47eed Perjelas deskripsi proyek
+* | d26c1eb Tambah informasi penulis Choii
+|/  
+* 72a7f49 Tambah perubahan dari Choii
+* a5f837c Tambah fitur perpangkatan di README
+* 2fda693 Tambah dokumentasi pengguna
+* 0d75430 Bulatkan hasil bagi 2 desimal
+* 8dfab4d Tambah fungsi pangkat
+* e908bfe Perbaiki daftar fitur di README

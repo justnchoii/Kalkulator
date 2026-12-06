@@ -1,0 +1,38 @@
+
+# File hasil kompilasi Python
+__pycache__/
+*.pyc
+
+# File log
+*.log
+
+# File rahasia
+*.env
+
+# Folder virtual environment
+venv/
+
+# File sementara
+*.tmp
+# File hasil kompilasi Python
+__pycache__/
+*.pyc
+
+# File log
+*.log
+
+# File rahasia
+*.env
+
+# Folder virtual environment
+venv/
+
+# File sementara
+*.tmp
+?? bukti-p2-105841102324.txt
+?? desktop.ini
+!! __pycache__/
+!! app.log
+!! coba.tmp
+!! debug.log
+!! rahasia.env
